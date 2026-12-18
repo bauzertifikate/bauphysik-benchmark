@@ -1,0 +1,5 @@
+case_id,title,outdoor_c,transmission_w,ventilation_w,building_heat_load_w,units_sum_w,room_count,kernel_version
+HL-01a-efh-1965-ts,"EFH Bestand 1965 — DIN/TS Tabelle 5 (Keller f1=0,50 / Dach f1=0,80)",-12.0,8279.5,1007.1,9286.6,9286.6,6,1.15.0
+HL-01b-efh-1965-kalt,EFH Bestand 1965 — Sensitivität: bekannte Raumtemperaturen (Keller 8 °C / Dach 0 °C),-12.0,9395.2,1007.1,10402.3,10402.3,6,1.15.0
+HL-02-efh-2026-wrg,"EFH Neubau 2026 — Bodenplatte (U_equiv) + WRG (η = 80 %) + n50 = 1,0 h⁻¹",-12.0,2335.6,432.7,2768.3,2768.3,6,1.15.0
+HL-03-mfh-2we,MFH Ausschnitt (2 WE) — Wohnungstrennwand (iaBE) + Treppenhaus + Bad-Wärmeaustausch,-12.0,2391.8,827.4,3219.3,3360.0,4,1.15.0

@@ -1,0 +1,95 @@
+{
+  "id": "SW-04-buero-s1-s6",
+  "input": {
+    "construction": "medium",
+    "doubleSkinFacade": false,
+    "floorArea": 30.0,
+    "name": "Einzelbüro Süd/Nord",
+    "nightVentilation": "high",
+    "nightVentilationBySystem": true,
+    "passiveCooling": true,
+    "region": "C",
+    "specialGeometry": false,
+    "sunspace": null,
+    "transparentInsulation": false,
+    "usage": "nonResidential",
+    "windows": [
+      {
+        "area": 4.0,
+        "azimuth": 0.0,
+        "g": 0.5,
+        "name": "Nord",
+        "panes": "double",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "kind": "noDevice"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      },
+      {
+        "area": 3.0,
+        "azimuth": 180.0,
+        "g": 0.35,
+        "name": "Süd (SSG + Raffstore)",
+        "panes": "triple",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "device": {
+            "kind": "blind",
+            "position": "external",
+            "reflectance": "light",
+            "transmission": "medium"
+          },
+          "kind": "reference"
+        },
+        "surroundings": 0.9,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      },
+      {
+        "area": 1.0,
+        "azimuth": 180.0,
+        "g": 0.6,
+        "name": "Dachfenster Süd 30°",
+        "panes": "double",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "device": {
+            "position": "internal",
+            "reflectance": "white",
+            "transmission": "low"
+          },
+          "kind": "reference"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 30.0
+      }
+    ]
+  },
+  "margin": 0.1271,
+  "passes": true,
+  "sParts": {
+    "s1": 0.113,
+    "s2": -0.00067,
+    "s3": 0.01125,
+    "s4": -0.00438,
+    "s5": 0.05,
+    "s6": 0.04
+  },
+  "sVorh": 0.08211,
+  "sZul": 0.20921,
+  "simulationLimitKhA": 500.0,
+  "simulationNeed": "NotNeeded",
+  "simulationRefTempC": 27.0,
+  "skipRouteA": false,
+  "skipRouteB": false,
+  "title": "Einzelbüro NWG (Region C, mittel, hohe Nachtlüftung, passive Kühlung — S1 bis S6)",
+  "verdict": "Passes",
+  "windowRatio": 0.2667
+}

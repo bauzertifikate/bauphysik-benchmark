@@ -1,0 +1,155 @@
+{
+  "module": "iso10211-uvalues",
+  "norms": [
+    "DIN EN ISO 10211:2018-03 (Anhang C, 2D & 3D)",
+    "DIN EN ISO 6946:2018-03 (+ Berichtigung 1:2023-04)",
+    "DIN EN ISO 10077-1:2020-10"
+  ],
+  "kernelVersion": "1.15.0",
+  "generatedOn": "2026-12-18",
+  "iso10211": [
+    {
+      "cells": 3200,
+      "dimension": "2D",
+      "id": "ISO10211-C1",
+      "iterations": 83,
+      "maxTempDiffAnalyticK": 0.0022,
+      "maxTempDiffPrintedK": 0.0463,
+      "normLimitTempK": 0.1,
+      "passes": true,
+      "title": "Anhang C Fall 1 — Quadratische Säule (28 Prüfpunkte)"
+    },
+    {
+      "balanceRelative": 4.527233023876883e-10,
+      "cells": 43818,
+      "dimension": "2D",
+      "heatFlowDiffWPerM": 0.0077,
+      "heatFlowWPerM": 9.4923,
+      "id": "ISO10211-C2",
+      "iterations": 692,
+      "maxTempDiffK": 0.0387,
+      "normHeatFlowWPerM": 9.5,
+      "normLimitHeatFlowWPerM": 0.1,
+      "normLimitTempK": 0.1,
+      "passes": true,
+      "refinementChangePct": 0.0046,
+      "title": "Anhang C Fall 2 — Beton/Holz/Dämmung/Alu-Profil (9 Punkte A–I)"
+    },
+    {
+      "asymmetry": 1.7926773535979705e-11,
+      "balanceRelative": 1.678963242553606e-11,
+      "cells": 404796,
+      "dimension": "3D",
+      "id": "ISO10211-C3",
+      "maxFlowDiffPct": 0.155,
+      "maxTempDiffK": 0.0108,
+      "minTempLowerC": 11.33,
+      "minTempUpperC": 11.121,
+      "netFlowOutsideW": 60.05,
+      "normLimitFlowPct": 1.0,
+      "normLimitTempK": 0.1,
+      "normMinTempLowerC": 11.32,
+      "normMinTempUpperC": 11.11,
+      "normNetFlowOutsideW": 59.98,
+      "passes": true,
+      "title": "Anhang C Fall 3 — Balkonplatte / 3D-Wandecke (3 Umgebungen)",
+      "unknowns": 268588
+    },
+    {
+      "balanceRelative": 2.017144534406773e-12,
+      "cells": 511560,
+      "dimension": "3D",
+      "heatFlowDiffPct": 0.1,
+      "heatFlowW": 0.54054,
+      "id": "ISO10211-C4",
+      "iterations": 269,
+      "maxExtSurfaceTempC": 0.8032,
+      "normHeatFlowW": 0.54,
+      "normLimitFlowPct": 1.0,
+      "normLimitTempK": 0.005,
+      "normMaxExtSurfaceTempC": 0.805,
+      "passes": true,
+      "tempDiffK": 0.0018,
+      "title": "Anhang C Fall 4 — Stahlstab durch 200-mm-Dämmplatte",
+      "unknowns": 269643
+    }
+  ],
+  "iso6946": [
+    {
+      "id": "U-01-wdvs-mauerwerk",
+      "title": "Außenwand WDVS (24 cm Mauerwerk + 16 cm EPS 035)",
+      "uWPerM2K": 0.1922,
+      "rTotalM2KPerW": 5.2029,
+      "rComponentM2KPerW": 5.0329,
+      "rsi": 0.13,
+      "rse": 0.04,
+      "limits": null
+    },
+    {
+      "id": "U-02-holzstaender-inhomogen",
+      "title": "Holzständer-Außenwand (inhomogene Gefachdämmung 14 % Holz / 86 % MiWo 035 + 6 cm Holzfaser)",
+      "uWPerM2K": 0.1638,
+      "rTotalM2KPerW": 6.1059,
+      "rComponentM2KPerW": 5.9359,
+      "rsi": 0.13,
+      "rse": 0.04,
+      "limits": {
+        "lower": 5.883014454949882,
+        "relativeError": 0.03649961925809009,
+        "upper": 6.328738799200099
+      }
+    },
+    {
+      "id": "U-03-flachdach-warm",
+      "title": "Flachdach massiv (20 cm Stahlbeton + 22 cm PUR 024, Wärmestrom aufwärts)",
+      "uWPerM2K": 0.1058,
+      "rTotalM2KPerW": 9.4524,
+      "rComponentM2KPerW": 9.3124,
+      "rsi": 0.1,
+      "rse": 0.04,
+      "limits": null
+    },
+    {
+      "id": "U-04-kellerdecke-gedaemmt",
+      "title": "Kellerdecke (18 cm Stahlbeton + 10 cm MiWo 035 gegen unbeheizten Keller, abwärts)",
+      "uWPerM2K": 0.2316,
+      "rTotalM2KPerW": 4.3183,
+      "rComponentM2KPerW": 3.9783,
+      "rsi": 0.17,
+      "rse": 0.17,
+      "limits": null
+    }
+  ],
+  "iso10077": [
+    {
+      "id": "W-01-fenster-2fach-pvc",
+      "title": "Standardfenster 1,23 × 1,48 m (2-fach WSV, PVC-Rahmen, Alu-Randverbund)",
+      "uWPerM2K": 1.3596,
+      "areaM2": 1.82,
+      "frameFraction": 0.3,
+      "infillConductanceWPerK": 1.4014,
+      "frameConductanceWPerK": 0.7098,
+      "edgeConductanceWPerK": 0.3632
+    },
+    {
+      "id": "W-02-fenster-3fach-holzalu",
+      "title": "Neubaufenster 1,23 × 1,48 m (3-fach WSV, Holz-Alu-Rahmen, warme Kante)",
+      "uWPerM2K": 0.8073,
+      "areaM2": 1.82,
+      "frameFraction": 0.3,
+      "infillConductanceWPerK": 0.7644,
+      "frameConductanceWPerK": 0.546,
+      "edgeConductanceWPerK": 0.1589
+    },
+    {
+      "id": "W-03-haustuer-paneel-glas",
+      "title": "Haustür 1,10 × 2,18 m (Holz-Alu-Rahmen, gedämmtes Paneel + 3-fach Glaslichtausschnitt)",
+      "uWPerM2K": 0.8723,
+      "areaM2": 2.398,
+      "frameFraction": 0.3003,
+      "infillConductanceWPerK": 1.1117,
+      "frameConductanceWPerK": 0.864,
+      "edgeConductanceWPerK": 0.116
+    }
+  ]
+}

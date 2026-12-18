@@ -1,0 +1,69 @@
+{
+  "id": "SW-01a-wohnen-ohne",
+  "input": {
+    "construction": "heavy",
+    "doubleSkinFacade": false,
+    "floorArea": 25.0,
+    "name": "Wohnzimmer (ohne Sonnenschutz)",
+    "nightVentilation": "increased",
+    "nightVentilationBySystem": false,
+    "passiveCooling": false,
+    "region": "B",
+    "specialGeometry": false,
+    "sunspace": null,
+    "transparentInsulation": false,
+    "usage": "residential",
+    "windows": [
+      {
+        "area": 3.5,
+        "azimuth": 180.0,
+        "g": 0.6,
+        "name": "Süd",
+        "panes": "double",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "kind": "noDevice"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      },
+      {
+        "area": 2.0,
+        "azimuth": 270.0,
+        "g": 0.6,
+        "name": "West",
+        "panes": "double",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "kind": "noDevice"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      }
+    ]
+  },
+  "margin": -0.00982,
+  "passes": false,
+  "sParts": {
+    "s1": 0.113,
+    "s2": 0.00918,
+    "s3": 0.0,
+    "s4": -0.0,
+    "s5": 0.0,
+    "s6": 0.0
+  },
+  "sVorh": 0.132,
+  "sZul": 0.12218,
+  "simulationLimitKhA": 1200.0,
+  "simulationNeed": "Optional",
+  "simulationRefTempC": 26.0,
+  "skipRouteA": false,
+  "skipRouteB": false,
+  "title": "Wohnzimmer Süd/West (Region B, schwer) — ohne Sonnenschutz",
+  "verdict": "Fails",
+  "windowRatio": 0.22
+}

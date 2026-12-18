@@ -1,0 +1,432 @@
+{
+  "module": "din12831",
+  "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+  "kernelVersion": "1.15.0",
+  "generatedOn": "2026-12-18",
+  "cases": [
+    {
+      "id": "HL-01a-efh-1965-ts",
+      "title": "EFH Bestand 1965 — DIN/TS Tabelle 5 (Keller f1=0,50 / Dach f1=0,80)",
+      "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+      "kernelVersion": "1.15.0",
+      "outdoorC": -12.0,
+      "buildingTotals": {
+        "transmissionW": 8279.5,
+        "ventilationW": 1007.1,
+        "heatLoadW": 9286.6
+      },
+      "units": [
+        {
+          "heatLoadW": 9286.6,
+          "id": "WE1",
+          "transmissionW": 8279.5,
+          "ventilationW": 1007.1
+        }
+      ],
+      "rooms": [
+        {
+          "heatLoadW": 2746.0,
+          "id": "wohnen",
+          "name": "Wohnzimmer",
+          "specificWPerM2": 76.3,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 316.8,
+          "transmissionIeW": 1920.0,
+          "transmissionIgW": 0.0,
+          "transmissionW": 2236.8,
+          "unit": "WE1",
+          "ventilationW": 509.2
+        },
+        {
+          "heatLoadW": 1385.3,
+          "id": "kueche",
+          "name": "Küche",
+          "specificWPerM2": 86.6,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 140.8,
+          "transmissionIeW": 1016.0,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1156.8,
+          "unit": "WE1",
+          "ventilationW": 228.5
+        },
+        {
+          "heatLoadW": 984.2,
+          "id": "flur_eg",
+          "name": "Flur EG",
+          "specificWPerM2": 54.7,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 158.4,
+          "transmissionIeW": 571.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 729.6,
+          "unit": "WE1",
+          "ventilationW": 254.6
+        },
+        {
+          "heatLoadW": 1971.7,
+          "id": "schlafen_1",
+          "name": "Schlafzimmer",
+          "specificWPerM2": 70.4,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": -74.9,
+          "transmissionIaeW": 143.4,
+          "transmissionIeW": 1507.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1575.7,
+          "unit": "WE1",
+          "ventilationW": 396.0
+        },
+        {
+          "heatLoadW": 1783.9,
+          "id": "schlafen_2",
+          "name": "Kinderzimmer",
+          "specificWPerM2": 74.3,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 122.9,
+          "transmissionIeW": 1321.6,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1444.5,
+          "unit": "WE1",
+          "ventilationW": 339.5
+        },
+        {
+          "heatLoadW": 1422.6,
+          "id": "bad",
+          "name": "Badezimmer",
+          "specificWPerM2": 79.0,
+          "temperatureC": 24.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 74.9,
+          "transmissionIaeW": 103.7,
+          "transmissionIeW": 957.6,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1136.2,
+          "unit": "WE1",
+          "ventilationW": 286.4
+        }
+      ]
+    },
+    {
+      "id": "HL-01b-efh-1965-kalt",
+      "title": "EFH Bestand 1965 — Sensitivität: bekannte Raumtemperaturen (Keller 8 °C / Dach 0 °C)",
+      "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+      "kernelVersion": "1.15.0",
+      "outdoorC": -12.0,
+      "buildingTotals": {
+        "transmissionW": 9395.2,
+        "ventilationW": 1007.1,
+        "heatLoadW": 10402.3
+      },
+      "units": [
+        {
+          "heatLoadW": 10402.3,
+          "id": "WE1",
+          "transmissionW": 9395.2,
+          "ventilationW": 1007.1
+        }
+      ],
+      "rooms": [
+        {
+          "heatLoadW": 2904.4,
+          "id": "wohnen",
+          "name": "Wohnzimmer",
+          "specificWPerM2": 80.7,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 475.2,
+          "transmissionIeW": 1920.0,
+          "transmissionIgW": 0.0,
+          "transmissionW": 2395.2,
+          "unit": "WE1",
+          "ventilationW": 509.2
+        },
+        {
+          "heatLoadW": 1455.7,
+          "id": "kueche",
+          "name": "Küche",
+          "specificWPerM2": 91.0,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 211.2,
+          "transmissionIeW": 1016.0,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1227.2,
+          "unit": "WE1",
+          "ventilationW": 228.5
+        },
+        {
+          "heatLoadW": 1063.4,
+          "id": "flur_eg",
+          "name": "Flur EG",
+          "specificWPerM2": 59.1,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 237.6,
+          "transmissionIeW": 571.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 808.8,
+          "unit": "WE1",
+          "ventilationW": 254.6
+        },
+        {
+          "heatLoadW": 2276.4,
+          "id": "schlafen_1",
+          "name": "Schlafzimmer",
+          "specificWPerM2": 81.3,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": -74.9,
+          "transmissionIaeW": 448.0,
+          "transmissionIeW": 1507.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1880.3,
+          "unit": "WE1",
+          "ventilationW": 396.0
+        },
+        {
+          "heatLoadW": 2045.1,
+          "id": "schlafen_2",
+          "name": "Kinderzimmer",
+          "specificWPerM2": 85.2,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 384.0,
+          "transmissionIeW": 1321.6,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1705.6,
+          "unit": "WE1",
+          "ventilationW": 339.5
+        },
+        {
+          "heatLoadW": 1664.5,
+          "id": "bad",
+          "name": "Badezimmer",
+          "specificWPerM2": 92.5,
+          "temperatureC": 24.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 74.9,
+          "transmissionIaeW": 345.6,
+          "transmissionIeW": 957.6,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1378.1,
+          "unit": "WE1",
+          "ventilationW": 286.4
+        }
+      ]
+    },
+    {
+      "id": "HL-02-efh-2026-wrg",
+      "title": "EFH Neubau 2026 — Bodenplatte (U_equiv) + WRG (η = 80 %) + n50 = 1,0 h⁻¹",
+      "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+      "kernelVersion": "1.15.0",
+      "outdoorC": -12.0,
+      "buildingTotals": {
+        "transmissionW": 2335.6,
+        "ventilationW": 432.7,
+        "heatLoadW": 2768.3
+      },
+      "units": [
+        {
+          "heatLoadW": 2768.3,
+          "id": "WE1",
+          "transmissionW": 2335.6,
+          "ventilationW": 432.7
+        }
+      ],
+      "rooms": [
+        {
+          "heatLoadW": 827.8,
+          "id": "wohnen",
+          "name": "Wohnen / Essen",
+          "specificWPerM2": 19.7,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 526.1,
+          "transmissionIgW": 129.8,
+          "transmissionW": 655.8,
+          "unit": "WE1",
+          "ventilationW": 172.0
+        },
+        {
+          "heatLoadW": 278.3,
+          "id": "kueche",
+          "name": "Küche",
+          "specificWPerM2": 17.4,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 192.0,
+          "transmissionIgW": 49.4,
+          "transmissionW": 241.4,
+          "unit": "WE1",
+          "ventilationW": 36.9
+        },
+        {
+          "heatLoadW": 274.7,
+          "id": "flur_eg",
+          "name": "Diele / HWR",
+          "specificWPerM2": 16.2,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 140.4,
+          "transmissionIgW": 52.5,
+          "transmissionW": 192.9,
+          "unit": "WE1",
+          "ventilationW": 81.9
+        },
+        {
+          "heatLoadW": 621.4,
+          "id": "schlafen_1",
+          "name": "Schlafzimmer",
+          "specificWPerM2": 20.7,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": -63.6,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 501.8,
+          "transmissionIgW": 0.0,
+          "transmissionW": 438.2,
+          "unit": "WE1",
+          "ventilationW": 183.3
+        },
+        {
+          "heatLoadW": 607.6,
+          "id": "schlafen_2",
+          "name": "Kind / Arbeiten",
+          "specificWPerM2": 22.5,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 0.0,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 443.8,
+          "transmissionIgW": 0.0,
+          "transmissionW": 443.8,
+          "unit": "WE1",
+          "ventilationW": 163.8
+        },
+        {
+          "heatLoadW": 441.0,
+          "id": "bad",
+          "name": "Badezimmer",
+          "specificWPerM2": 24.5,
+          "temperatureC": 24.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 63.6,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 299.9,
+          "transmissionIgW": 0.0,
+          "transmissionW": 363.5,
+          "unit": "WE1",
+          "ventilationW": 77.6
+        }
+      ]
+    },
+    {
+      "id": "HL-03-mfh-2we",
+      "title": "MFH Ausschnitt (2 WE) — Wohnungstrennwand (iaBE) + Treppenhaus + Bad-Wärmeaustausch",
+      "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+      "kernelVersion": "1.15.0",
+      "outdoorC": -12.0,
+      "buildingTotals": {
+        "transmissionW": 2391.8,
+        "ventilationW": 827.4,
+        "heatLoadW": 3219.3
+      },
+      "units": [
+        {
+          "heatLoadW": 1635.2,
+          "id": "WE-Nord",
+          "transmissionW": 1221.5,
+          "ventilationW": 413.7
+        },
+        {
+          "heatLoadW": 1724.8,
+          "id": "WE-Sued",
+          "transmissionW": 1311.1,
+          "ventilationW": 413.7
+        }
+      ],
+      "rooms": [
+        {
+          "heatLoadW": 1590.4,
+          "id": "n_wohnen",
+          "name": "WE Nord — Wohnen",
+          "specificWPerM2": 35.3,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 70.4,
+          "transmissionIaW": -62.4,
+          "transmissionIaeW": 126.7,
+          "transmissionIeW": 819.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 953.9,
+          "unit": "WE-Nord",
+          "ventilationW": 636.5
+        },
+        {
+          "heatLoadW": 458.5,
+          "id": "n_bad",
+          "name": "WE Nord — Bad",
+          "specificWPerM2": 38.2,
+          "temperatureC": 24.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 62.4,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 205.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 267.6,
+          "unit": "WE-Nord",
+          "ventilationW": 190.9
+        },
+        {
+          "heatLoadW": 1680.0,
+          "id": "s_wohnen",
+          "name": "WE Süd — Wohnen",
+          "specificWPerM2": 37.3,
+          "temperatureC": 20.0,
+          "transmissionIaBeW": 70.4,
+          "transmissionIaW": -62.4,
+          "transmissionIaeW": 126.7,
+          "transmissionIeW": 908.8,
+          "transmissionIgW": 0.0,
+          "transmissionW": 1043.5,
+          "unit": "WE-Sued",
+          "ventilationW": 636.5
+        },
+        {
+          "heatLoadW": 458.5,
+          "id": "s_bad",
+          "name": "WE Süd — Bad",
+          "specificWPerM2": 38.2,
+          "temperatureC": 24.0,
+          "transmissionIaBeW": 0.0,
+          "transmissionIaW": 62.4,
+          "transmissionIaeW": 0.0,
+          "transmissionIeW": 205.2,
+          "transmissionIgW": 0.0,
+          "transmissionW": 267.6,
+          "unit": "WE-Sued",
+          "ventilationW": 190.9
+        }
+      ]
+    }
+  ]
+}

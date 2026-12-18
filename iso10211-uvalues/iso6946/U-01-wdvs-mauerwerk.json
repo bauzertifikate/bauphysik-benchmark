@@ -1,0 +1,58 @@
+{
+  "input": {
+    "flow": "horizontal",
+    "layers": [
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.7
+            }
+          }
+        ],
+        "thickness": 0.015
+      },
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.56
+            }
+          }
+        ],
+        "thickness": 0.24
+      },
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.035
+            }
+          }
+        ],
+        "thickness": 0.16
+      },
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.87
+            }
+          }
+        ],
+        "thickness": 0.01
+      }
+    ],
+    "outside": {
+      "kind": "outdoorAir"
+    }
+  }
+}

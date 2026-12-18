@@ -1,0 +1,20 @@
+{
+  "input": {
+    "frames": [
+      {
+        "area": 0.546,
+        "u": 1.0
+      }
+    ],
+    "glazingBars": [],
+    "glazings": [
+      {
+        "area": 1.274,
+        "perimeter": 4.54,
+        "psi": 0.035,
+        "u": 0.6
+      }
+    ],
+    "panels": []
+  }
+}

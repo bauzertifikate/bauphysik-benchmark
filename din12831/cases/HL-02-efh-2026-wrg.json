@@ -1,0 +1,601 @@
+{
+  "id": "HL-02-efh-2026-wrg",
+  "title": "EFH Neubau 2026 — Bodenplatte (U_equiv) + WRG (η = 80 %) + n50 = 1,0 h⁻¹",
+  "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+  "kernelVersion": "1.15.0",
+  "outdoorC": -12.0,
+  "buildingTotals": {
+    "transmissionW": 2335.6,
+    "ventilationW": 432.7,
+    "heatLoadW": 2768.3
+  },
+  "units": [
+    {
+      "heatLoadW": 2768.3,
+      "id": "WE1",
+      "transmissionW": 2335.6,
+      "ventilationW": 432.7
+    }
+  ],
+  "rooms": [
+    {
+      "heatLoadW": 827.8,
+      "id": "wohnen",
+      "name": "Wohnen / Essen",
+      "specificWPerM2": 19.7,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 526.1,
+      "transmissionIgW": 129.8,
+      "transmissionW": 655.8,
+      "unit": "WE1",
+      "ventilationW": 172.0
+    },
+    {
+      "heatLoadW": 278.3,
+      "id": "kueche",
+      "name": "Küche",
+      "specificWPerM2": 17.4,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 192.0,
+      "transmissionIgW": 49.4,
+      "transmissionW": 241.4,
+      "unit": "WE1",
+      "ventilationW": 36.9
+    },
+    {
+      "heatLoadW": 274.7,
+      "id": "flur_eg",
+      "name": "Diele / HWR",
+      "specificWPerM2": 16.2,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 140.4,
+      "transmissionIgW": 52.5,
+      "transmissionW": 192.9,
+      "unit": "WE1",
+      "ventilationW": 81.9
+    },
+    {
+      "heatLoadW": 621.4,
+      "id": "schlafen_1",
+      "name": "Schlafzimmer",
+      "specificWPerM2": 20.7,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": -63.6,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 501.8,
+      "transmissionIgW": 0.0,
+      "transmissionW": 438.2,
+      "unit": "WE1",
+      "ventilationW": 183.3
+    },
+    {
+      "heatLoadW": 607.6,
+      "id": "schlafen_2",
+      "name": "Kind / Arbeiten",
+      "specificWPerM2": 22.5,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 443.8,
+      "transmissionIgW": 0.0,
+      "transmissionW": 443.8,
+      "unit": "WE1",
+      "ventilationW": 163.8
+    },
+    {
+      "heatLoadW": 441.0,
+      "id": "bad",
+      "name": "Badezimmer",
+      "specificWPerM2": 24.5,
+      "temperatureC": 24.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 63.6,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 299.9,
+      "transmissionIgW": 0.0,
+      "transmissionW": 363.5,
+      "unit": "WE1",
+      "ventilationW": 77.6
+    }
+  ],
+  "input": {
+    "airtightness": {
+      "kind": "airChange",
+      "smallOpenings": 0.0,
+      "value": 1.0
+    },
+    "climate": {
+      "annualMean": 9.0,
+      "referenceHeight": 81.0,
+      "referenceTemperature": -12.0,
+      "siteHeight": 81.0
+    },
+    "ground": {
+      "area": 75.0,
+      "perimeter": 35.0
+    },
+    "surchargesInTotals": false,
+    "thermalBridges": {
+      "case": "B",
+      "kind": "case"
+    },
+    "timeConstant": {
+      "kind": "none"
+    },
+    "units": [
+      {
+        "id": "WE1",
+        "zones": [
+          {
+            "airtightness": null,
+            "atd": null,
+            "envelopeArea": null,
+            "exposure": {
+              "baseHeight": 0.0,
+              "facades": "several",
+              "height": 6.0,
+              "shielding": "normal"
+            },
+            "id": "haus",
+            "model": "general",
+            "rooms": [
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 28.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Süd/West",
+                    "u": 0.18
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 12.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Süd/West",
+                    "u": 0.85
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 42.0,
+                    "boundary": {
+                      "bPrime": {
+                        "kind": "building"
+                      },
+                      "depth": 0.0,
+                      "element": "floorSlab",
+                      "kind": "ground",
+                      "shallowGroundwater": false,
+                      "uEquiv": null
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Bodenplatte",
+                    "u": 0.2
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 42.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 60.0,
+                  "transfer": []
+                },
+                "height": 2.65,
+                "id": "wohnen",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Wohnen / Essen",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 111.3
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 16.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord/Ost",
+                    "u": 0.18
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 3.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Ost",
+                    "u": 0.85
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 16.0,
+                    "boundary": {
+                      "bPrime": {
+                        "kind": "building"
+                      },
+                      "depth": 0.0,
+                      "element": "floorSlab",
+                      "kind": "ground",
+                      "shallowGroundwater": false,
+                      "uEquiv": null
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Bodenplatte",
+                    "u": 0.2
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 16.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 45.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.65,
+                "id": "kueche",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Küche",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 42.4
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 8.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord",
+                    "u": 0.18
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 2.2,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Haustür",
+                    "u": 1.2
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 17.0,
+                    "boundary": {
+                      "bPrime": {
+                        "kind": "building"
+                      },
+                      "depth": 0.0,
+                      "element": "floorSlab",
+                      "kind": "ground",
+                      "shallowGroundwater": false,
+                      "uEquiv": null
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Bodenplatte",
+                    "u": 0.2
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 17.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 15.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.65,
+                "id": "flur_eg",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Diele / HWR",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "office"
+                },
+                "volume": 45.05
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 22.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Süd/Ost",
+                    "u": 0.18
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 6.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Süd",
+                    "u": 0.85
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 34.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Dach",
+                    "u": 0.14
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.6,
+                    "boundary": {
+                      "id": "bad",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Bad",
+                    "u": 1.5
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 30.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 40.0,
+                  "transfer": []
+                },
+                "height": 2.65,
+                "id": "schlafen_1",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Schlafzimmer",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 79.5
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 20.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand West/Nord",
+                    "u": 0.18
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 5.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster West",
+                    "u": 0.85
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 31.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Dach",
+                    "u": 0.14
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 27.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 35.0,
+                  "transfer": []
+                },
+                "height": 2.65,
+                "id": "schlafen_2",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Kind / Arbeiten",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 71.55
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 13.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord",
+                    "u": 0.18
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 2.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Nord",
+                    "u": 0.85
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 20.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Dach",
+                    "u": 0.14
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.6,
+                    "boundary": {
+                      "id": "schlafen_1",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Schlafzimmer",
+                    "u": 1.5
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 18.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 75.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.65,
+                "id": "bad",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Badezimmer",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "bath"
+                },
+                "volume": 47.699999999999996
+              }
+            ],
+            "supply": {
+              "efficiency": 0.8,
+              "kind": "recovery"
+            }
+          }
+        ]
+      }
+    ],
+    "ventilationOutdoor": "site"
+  }
+}

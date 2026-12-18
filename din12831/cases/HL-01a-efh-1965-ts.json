@@ -1,0 +1,625 @@
+{
+  "id": "HL-01a-efh-1965-ts",
+  "title": "EFH Bestand 1965 — DIN/TS Tabelle 5 (Keller f1=0,50 / Dach f1=0,80)",
+  "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+  "kernelVersion": "1.15.0",
+  "outdoorC": -12.0,
+  "buildingTotals": {
+    "transmissionW": 8279.5,
+    "ventilationW": 1007.1,
+    "heatLoadW": 9286.6
+  },
+  "units": [
+    {
+      "heatLoadW": 9286.6,
+      "id": "WE1",
+      "transmissionW": 8279.5,
+      "ventilationW": 1007.1
+    }
+  ],
+  "rooms": [
+    {
+      "heatLoadW": 2746.0,
+      "id": "wohnen",
+      "name": "Wohnzimmer",
+      "specificWPerM2": 76.3,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 316.8,
+      "transmissionIeW": 1920.0,
+      "transmissionIgW": 0.0,
+      "transmissionW": 2236.8,
+      "unit": "WE1",
+      "ventilationW": 509.2
+    },
+    {
+      "heatLoadW": 1385.3,
+      "id": "kueche",
+      "name": "Küche",
+      "specificWPerM2": 86.6,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 140.8,
+      "transmissionIeW": 1016.0,
+      "transmissionIgW": 0.0,
+      "transmissionW": 1156.8,
+      "unit": "WE1",
+      "ventilationW": 228.5
+    },
+    {
+      "heatLoadW": 984.2,
+      "id": "flur_eg",
+      "name": "Flur EG",
+      "specificWPerM2": 54.7,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 158.4,
+      "transmissionIeW": 571.2,
+      "transmissionIgW": 0.0,
+      "transmissionW": 729.6,
+      "unit": "WE1",
+      "ventilationW": 254.6
+    },
+    {
+      "heatLoadW": 1971.7,
+      "id": "schlafen_1",
+      "name": "Schlafzimmer",
+      "specificWPerM2": 70.4,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": -74.9,
+      "transmissionIaeW": 143.4,
+      "transmissionIeW": 1507.2,
+      "transmissionIgW": 0.0,
+      "transmissionW": 1575.7,
+      "unit": "WE1",
+      "ventilationW": 396.0
+    },
+    {
+      "heatLoadW": 1783.9,
+      "id": "schlafen_2",
+      "name": "Kinderzimmer",
+      "specificWPerM2": 74.3,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 0.0,
+      "transmissionIaeW": 122.9,
+      "transmissionIeW": 1321.6,
+      "transmissionIgW": 0.0,
+      "transmissionW": 1444.5,
+      "unit": "WE1",
+      "ventilationW": 339.5
+    },
+    {
+      "heatLoadW": 1422.6,
+      "id": "bad",
+      "name": "Badezimmer",
+      "specificWPerM2": 79.0,
+      "temperatureC": 24.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 74.9,
+      "transmissionIaeW": 103.7,
+      "transmissionIeW": 957.6,
+      "transmissionIgW": 0.0,
+      "transmissionW": 1136.2,
+      "unit": "WE1",
+      "ventilationW": 286.4
+    }
+  ],
+  "input": {
+    "airtightness": {
+      "class": "C",
+      "kind": "class"
+    },
+    "climate": {
+      "annualMean": 9.0,
+      "referenceHeight": 81.0,
+      "referenceTemperature": -12.0,
+      "siteHeight": 81.0
+    },
+    "ground": null,
+    "surchargesInTotals": false,
+    "thermalBridges": {
+      "case": "D",
+      "kind": "case"
+    },
+    "timeConstant": {
+      "kind": "none"
+    },
+    "units": [
+      {
+        "id": "WE1",
+        "zones": [
+          {
+            "airtightness": null,
+            "atd": null,
+            "envelopeArea": null,
+            "exposure": {
+              "baseHeight": 0.0,
+              "facades": "several",
+              "height": 6.0,
+              "shielding": "normal"
+            },
+            "id": "haus",
+            "model": "general",
+            "rooms": [
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 26.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Süd/West",
+                    "u": 1.4
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 7.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Süd/West",
+                    "u": 2.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 36.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 10
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Kellerdecke",
+                    "u": 1.0
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 12.0,
+                    "boundary": {
+                      "id": "flur_eg",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Flur",
+                    "u": 1.8
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 36.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "wohnen",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Wohnzimmer",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 93.60000000000001
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 16.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord/Ost",
+                    "u": 1.4
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 2.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Ost",
+                    "u": 2.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 16.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 10
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Kellerdecke",
+                    "u": 1.0
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 16.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "kueche",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Küche",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 41.6
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 7.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord",
+                    "u": 1.4
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 2.2,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Haustür",
+                    "u": 2.9
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 18.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 10
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Kellerdecke",
+                    "u": 1.0
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 12.0,
+                    "boundary": {
+                      "id": "wohnen",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Wohnen",
+                    "u": 1.8
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 18.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "flur_eg",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Flur EG",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "office"
+                },
+                "volume": 46.800000000000004
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 23.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Süd/Ost",
+                    "u": 1.4
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 4.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Süd",
+                    "u": 2.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 28.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 7
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Oberste Geschossdecke",
+                    "u": 0.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.4,
+                    "boundary": {
+                      "id": "bad",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Bad",
+                    "u": 1.8
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 28.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "schlafen_1",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Schlafzimmer",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 72.8
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 21.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand West/Nord",
+                    "u": 1.4
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 3.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster West",
+                    "u": 2.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 24.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 7
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Oberste Geschossdecke",
+                    "u": 0.7
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 24.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "schlafen_2",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Kinderzimmer",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 62.400000000000006
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 14.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord",
+                    "u": 1.4
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 2.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Nord",
+                    "u": 2.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 18.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 7
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Oberste Geschossdecke",
+                    "u": 0.7
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.4,
+                    "boundary": {
+                      "id": "schlafen_1",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Schlafzimmer",
+                    "u": 1.8
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 18.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "bad",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "Badezimmer",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "bath"
+                },
+                "volume": 46.800000000000004
+              }
+            ],
+            "supply": {
+              "kind": "outdoor"
+            }
+          }
+        ]
+      }
+    ],
+    "ventilationOutdoor": "site"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "module": "din4108-2",
+  "norm": "DIN 4108-2:2026-05 Abschnitt 8 (Sonneneintragskennwert)",
+  "kernelVersion": "1.15.0",
+  "generatedOn": "2026-12-18",
+  "cases": [
+    {
+      "id": "SW-01a-wohnen-ohne",
+      "margin": -0.00982,
+      "passes": false,
+      "sParts": {
+        "s1": 0.113,
+        "s2": 0.00918,
+        "s3": 0.0,
+        "s4": -0.0,
+        "s5": 0.0,
+        "s6": 0.0
+      },
+      "sVorh": 0.132,
+      "sZul": 0.12218,
+      "simulationLimitKhA": 1200.0,
+      "simulationNeed": "Optional",
+      "simulationRefTempC": 26.0,
+      "skipRouteA": false,
+      "skipRouteB": false,
+      "title": "Wohnzimmer Süd/West (Region B, schwer) — ohne Sonnenschutz",
+      "verdict": "Fails",
+      "windowRatio": 0.22
+    },
+    {
+      "id": "SW-01b-wohnen-rollladen",
+      "margin": 0.1037,
+      "passes": true,
+      "sParts": {
+        "s1": 0.113,
+        "s2": 0.00918,
+        "s3": 0.0,
+        "s4": -0.0,
+        "s5": 0.0,
+        "s6": 0.0
+      },
+      "sVorh": 0.01848,
+      "sZul": 0.12218,
+      "simulationLimitKhA": 1200.0,
+      "simulationNeed": "NotNeeded",
+      "simulationRefTempC": 26.0,
+      "skipRouteA": false,
+      "skipRouteB": true,
+      "title": "Wohnzimmer Süd/West (Region B, schwer) — weißer Außenrollladen (Verzichtsroute b)",
+      "verdict": "NotRequired",
+      "windowRatio": 0.22
+    },
+    {
+      "id": "SW-02-schlafen-route-a",
+      "margin": 0.09036,
+      "passes": true,
+      "sParts": {
+        "s1": 0.098,
+        "s2": 0.03947,
+        "s3": 0.0,
+        "s4": -0.0,
+        "s5": 0.0,
+        "s6": 0.0
+      },
+      "sVorh": 0.04711,
+      "sZul": 0.13747,
+      "simulationLimitKhA": 1200.0,
+      "simulationNeed": "NotNeeded",
+      "simulationRefTempC": 25.0,
+      "skipRouteA": true,
+      "skipRouteB": false,
+      "title": "Schlafzimmer Nord/Ost (Region A, leichte Holzbauart) — Verzichtsroute a (f_W,g < 10 %)",
+      "verdict": "NotRequired",
+      "windowRatio": 0.0889
+    },
+    {
+      "id": "SW-03-dachstudio-sued",
+      "margin": 0.0829,
+      "passes": true,
+      "sParts": {
+        "s1": 0.078,
+        "s2": 0.01545,
+        "s3": 0.01667,
+        "s4": -0.01556,
+        "s5": 0.0,
+        "s6": 0.0
+      },
+      "sVorh": 0.01166,
+      "sZul": 0.09456,
+      "simulationLimitKhA": 1200.0,
+      "simulationNeed": "NotNeeded",
+      "simulationRefTempC": 27.0,
+      "skipRouteA": false,
+      "skipRouteB": true,
+      "title": "Dachstudio Süd mit Dachflächenfenster 35° (Region C, leicht, Sonnenschutzglas + Außenmarkise)",
+      "verdict": "NotRequired",
+      "windowRatio": 0.1929
+    },
+    {
+      "id": "SW-04-buero-s1-s6",
+      "margin": 0.1271,
+      "passes": true,
+      "sParts": {
+        "s1": 0.113,
+        "s2": -0.00067,
+        "s3": 0.01125,
+        "s4": -0.00438,
+        "s5": 0.05,
+        "s6": 0.04
+      },
+      "sVorh": 0.08211,
+      "sZul": 0.20921,
+      "simulationLimitKhA": 500.0,
+      "simulationNeed": "NotNeeded",
+      "simulationRefTempC": 27.0,
+      "skipRouteA": false,
+      "skipRouteB": false,
+      "title": "Einzelbüro NWG (Region C, mittel, hohe Nachtlüftung, passive Kühlung — S1 bis S6)",
+      "verdict": "Passes",
+      "windowRatio": 0.2667
+    },
+    {
+      "id": "SW-05-buero-simulation",
+      "margin": -0.22285,
+      "passes": false,
+      "sParts": {
+        "s1": 0.006,
+        "s2": -0.0413,
+        "s3": 0.0,
+        "s4": -0.0,
+        "s5": 0.0,
+        "s6": 0.0
+      },
+      "sVorh": 0.18755,
+      "sZul": -0.0353,
+      "simulationLimitKhA": 500.0,
+      "simulationNeed": "Optional",
+      "simulationRefTempC": 27.0,
+      "skipRouteA": false,
+      "skipRouteB": false,
+      "title": "Büro mit vollverglaster Südwest-Fassade (Region C, f_W,g = 62 %, Innen-Blendschutz → Simulation)",
+      "verdict": "Fails",
+      "windowRatio": 0.62
+    }
+  ]
+}

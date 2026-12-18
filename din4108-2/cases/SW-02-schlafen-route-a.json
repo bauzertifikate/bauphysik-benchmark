@@ -1,0 +1,54 @@
+{
+  "id": "SW-02-schlafen-route-a",
+  "input": {
+    "construction": "light",
+    "doubleSkinFacade": false,
+    "floorArea": 18.0,
+    "name": "Schlafzimmer Ost",
+    "nightVentilation": "increased",
+    "nightVentilationBySystem": false,
+    "passiveCooling": false,
+    "region": "A",
+    "specialGeometry": false,
+    "sunspace": null,
+    "transparentInsulation": false,
+    "usage": "residential",
+    "windows": [
+      {
+        "area": 1.6,
+        "azimuth": 90.0,
+        "g": 0.53,
+        "name": "Ost",
+        "panes": "triple",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "kind": "noDevice"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      }
+    ]
+  },
+  "margin": 0.09036,
+  "passes": true,
+  "sParts": {
+    "s1": 0.098,
+    "s2": 0.03947,
+    "s3": 0.0,
+    "s4": -0.0,
+    "s5": 0.0,
+    "s6": 0.0
+  },
+  "sVorh": 0.04711,
+  "sZul": 0.13747,
+  "simulationLimitKhA": 1200.0,
+  "simulationNeed": "NotNeeded",
+  "simulationRefTempC": 25.0,
+  "skipRouteA": true,
+  "skipRouteB": false,
+  "title": "Schlafzimmer Nord/Ost (Region A, leichte Holzbauart) — Verzichtsroute a (f_W,g < 10 %)",
+  "verdict": "NotRequired",
+  "windowRatio": 0.0889
+}

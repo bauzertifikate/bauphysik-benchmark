@@ -1,0 +1,77 @@
+{
+  "input": {
+    "flow": "horizontal",
+    "layers": [
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.25
+            }
+          }
+        ],
+        "thickness": 0.0125
+      },
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.13
+            }
+          }
+        ],
+        "thickness": 0.015
+      },
+      {
+        "parts": [
+          {
+            "fraction": 0.14,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.13
+            }
+          },
+          {
+            "fraction": 0.86,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.035
+            }
+          }
+        ],
+        "thickness": 0.2
+      },
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.043
+            }
+          }
+        ],
+        "thickness": 0.06
+      },
+      {
+        "parts": [
+          {
+            "fraction": 1.0,
+            "material": {
+              "kind": "conductivity",
+              "lambda": 0.87
+            }
+          }
+        ],
+        "thickness": 0.01
+      }
+    ],
+    "outside": {
+      "kind": "outdoorAir"
+    }
+  }
+}

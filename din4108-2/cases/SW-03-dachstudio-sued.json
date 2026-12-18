@@ -1,0 +1,81 @@
+{
+  "id": "SW-03-dachstudio-sued",
+  "input": {
+    "construction": "light",
+    "doubleSkinFacade": false,
+    "floorArea": 28.0,
+    "name": "Dachstudio Süd",
+    "nightVentilation": "increased",
+    "nightVentilationBySystem": false,
+    "passiveCooling": false,
+    "region": "C",
+    "specialGeometry": false,
+    "sunspace": null,
+    "transparentInsulation": false,
+    "usage": "residential",
+    "windows": [
+      {
+        "area": 3.0,
+        "azimuth": 180.0,
+        "g": 0.38,
+        "name": "Giebelfenster Süd",
+        "panes": "triple",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "device": {
+            "kind": "blind",
+            "position": "external",
+            "reflectance": "light",
+            "transmission": "medium"
+          },
+          "kind": "reference"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      },
+      {
+        "area": 2.4,
+        "azimuth": 180.0,
+        "g": 0.5,
+        "name": "Dachflächenfenster Süd 35°",
+        "panes": "triple",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "device": {
+            "kind": "blind",
+            "position": "external",
+            "reflectance": "light",
+            "transmission": "medium"
+          },
+          "kind": "reference"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 35.0
+      }
+    ]
+  },
+  "margin": 0.0829,
+  "passes": true,
+  "sParts": {
+    "s1": 0.078,
+    "s2": 0.01545,
+    "s3": 0.01667,
+    "s4": -0.01556,
+    "s5": 0.0,
+    "s6": 0.0
+  },
+  "sVorh": 0.01166,
+  "sZul": 0.09456,
+  "simulationLimitKhA": 1200.0,
+  "simulationNeed": "NotNeeded",
+  "simulationRefTempC": 27.0,
+  "skipRouteA": false,
+  "skipRouteB": true,
+  "title": "Dachstudio Süd mit Dachflächenfenster 35° (Region C, leicht, Sonnenschutzglas + Außenmarkise)",
+  "verdict": "NotRequired",
+  "windowRatio": 0.1929
+}

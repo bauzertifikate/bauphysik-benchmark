@@ -1,0 +1,489 @@
+{
+  "id": "HL-03-mfh-2we",
+  "title": "MFH Ausschnitt (2 WE) — Wohnungstrennwand (iaBE) + Treppenhaus + Bad-Wärmeaustausch",
+  "norm": "DIN EN 12831-1:2017-09 + DIN/TS 12831-1:2020-04",
+  "kernelVersion": "1.15.0",
+  "outdoorC": -12.0,
+  "buildingTotals": {
+    "transmissionW": 2391.8,
+    "ventilationW": 827.4,
+    "heatLoadW": 3219.3
+  },
+  "units": [
+    {
+      "heatLoadW": 1635.2,
+      "id": "WE-Nord",
+      "transmissionW": 1221.5,
+      "ventilationW": 413.7
+    },
+    {
+      "heatLoadW": 1724.8,
+      "id": "WE-Sued",
+      "transmissionW": 1311.1,
+      "ventilationW": 413.7
+    }
+  ],
+  "rooms": [
+    {
+      "heatLoadW": 1590.4,
+      "id": "n_wohnen",
+      "name": "WE Nord — Wohnen",
+      "specificWPerM2": 35.3,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 70.4,
+      "transmissionIaW": -62.4,
+      "transmissionIaeW": 126.7,
+      "transmissionIeW": 819.2,
+      "transmissionIgW": 0.0,
+      "transmissionW": 953.9,
+      "unit": "WE-Nord",
+      "ventilationW": 636.5
+    },
+    {
+      "heatLoadW": 458.5,
+      "id": "n_bad",
+      "name": "WE Nord — Bad",
+      "specificWPerM2": 38.2,
+      "temperatureC": 24.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 62.4,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 205.2,
+      "transmissionIgW": 0.0,
+      "transmissionW": 267.6,
+      "unit": "WE-Nord",
+      "ventilationW": 190.9
+    },
+    {
+      "heatLoadW": 1680.0,
+      "id": "s_wohnen",
+      "name": "WE Süd — Wohnen",
+      "specificWPerM2": 37.3,
+      "temperatureC": 20.0,
+      "transmissionIaBeW": 70.4,
+      "transmissionIaW": -62.4,
+      "transmissionIaeW": 126.7,
+      "transmissionIeW": 908.8,
+      "transmissionIgW": 0.0,
+      "transmissionW": 1043.5,
+      "unit": "WE-Sued",
+      "ventilationW": 636.5
+    },
+    {
+      "heatLoadW": 458.5,
+      "id": "s_bad",
+      "name": "WE Süd — Bad",
+      "specificWPerM2": 38.2,
+      "temperatureC": 24.0,
+      "transmissionIaBeW": 0.0,
+      "transmissionIaW": 62.4,
+      "transmissionIaeW": 0.0,
+      "transmissionIeW": 205.2,
+      "transmissionIgW": 0.0,
+      "transmissionW": 267.6,
+      "unit": "WE-Sued",
+      "ventilationW": 190.9
+    }
+  ],
+  "input": {
+    "airtightness": {
+      "class": "B",
+      "kind": "class"
+    },
+    "climate": {
+      "annualMean": 9.0,
+      "referenceHeight": 81.0,
+      "referenceTemperature": -12.0,
+      "siteHeight": 81.0
+    },
+    "ground": {
+      "area": 140.0,
+      "perimeter": 48.0
+    },
+    "surchargesInTotals": false,
+    "thermalBridges": {
+      "case": "D",
+      "kind": "case"
+    },
+    "timeConstant": {
+      "kind": "none"
+    },
+    "units": [
+      {
+        "id": "WE-Nord",
+        "zones": [
+          {
+            "airtightness": null,
+            "atd": null,
+            "envelopeArea": null,
+            "exposure": {
+              "baseHeight": 3.0,
+              "facades": "several",
+              "height": 6.0,
+              "shielding": "normal"
+            },
+            "id": "we_nord",
+            "model": "general",
+            "rooms": [
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 32.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord/West",
+                    "u": 0.35
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 8.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster West",
+                    "u": 1.3
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 22.0,
+                    "boundary": {
+                      "kind": "neighbourUnit",
+                      "temperature": {
+                        "insulation": "wschvo1995",
+                        "kind": "neighbour"
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Wohnungstrennwand",
+                    "u": 0.8
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 12.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 9
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Treppenhauswand",
+                    "u": 1.0
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.4,
+                    "boundary": {
+                      "id": "n_bad",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Bad",
+                    "u": 1.5
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 45.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "n_wohnen",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "WE Nord — Wohnen",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 117.0
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 8.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Nord",
+                    "u": 0.35
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 1.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Nord",
+                    "u": 1.3
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.4,
+                    "boundary": {
+                      "id": "n_wohnen",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Wohnen",
+                    "u": 1.5
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 12.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "n_bad",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "WE Nord — Bad",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "bath"
+                },
+                "volume": 31.200000000000003
+              }
+            ],
+            "supply": {
+              "kind": "outdoor"
+            }
+          }
+        ]
+      },
+      {
+        "id": "WE-Sued",
+        "zones": [
+          {
+            "airtightness": null,
+            "atd": null,
+            "envelopeArea": null,
+            "exposure": {
+              "baseHeight": 3.0,
+              "facades": "several",
+              "height": 6.0,
+              "shielding": "normal"
+            },
+            "id": "we_sued",
+            "model": "general",
+            "rooms": [
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 32.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Süd/Ost",
+                    "u": 0.35
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Süd",
+                    "u": 1.3
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 22.0,
+                    "boundary": {
+                      "kind": "neighbourUnit",
+                      "temperature": {
+                        "insulation": "wschvo1995",
+                        "kind": "neighbour"
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Wohnungstrennwand",
+                    "u": 0.8
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 12.0,
+                    "boundary": {
+                      "kind": "unheated",
+                      "temperature": {
+                        "kind": "table5",
+                        "row": 9
+                      }
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Treppenhauswand",
+                    "u": 1.0
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.4,
+                    "boundary": {
+                      "id": "s_bad",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Bad",
+                    "u": 1.5
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 45.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "s_wohnen",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "WE Süd — Wohnen",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "living"
+                },
+                "volume": 117.0
+              },
+              {
+                "comfort": null,
+                "elements": [
+                  {
+                    "airEnvelope": null,
+                    "area": 8.0,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Außenwand Ost",
+                    "u": 0.35
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 1.5,
+                    "boundary": {
+                      "kind": "outside"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Fenster Ost",
+                    "u": 1.3
+                  },
+                  {
+                    "airEnvelope": null,
+                    "area": 10.4,
+                    "boundary": {
+                      "id": "s_wohnen",
+                      "kind": "room"
+                    },
+                    "bridge": null,
+                    "heatedSurface": false,
+                    "height": null,
+                    "name": "Innenwand Wohnen",
+                    "u": 1.5
+                  }
+                ],
+                "emission": null,
+                "envelopeArea": null,
+                "floorArea": 12.0,
+                "flows": {
+                  "atd": null,
+                  "combustion": 0.0,
+                  "exhaust": 0.0,
+                  "open": 0.0,
+                  "supply": 0.0,
+                  "transfer": []
+                },
+                "height": 2.6,
+                "id": "s_bad",
+                "minAirChange": {
+                  "kind": "residential",
+                  "room": "occupied"
+                },
+                "name": "WE Süd — Bad",
+                "reheat": null,
+                "temperature": {
+                  "kind": "standard",
+                  "room": "bath"
+                },
+                "volume": 31.200000000000003
+              }
+            ],
+            "supply": {
+              "kind": "outdoor"
+            }
+          }
+        ]
+      }
+    ],
+    "ventilationOutdoor": "site"
+  }
+}

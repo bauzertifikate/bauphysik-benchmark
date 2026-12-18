@@ -1,0 +1,81 @@
+{
+  "id": "SW-01b-wohnen-rollladen",
+  "input": {
+    "construction": "heavy",
+    "doubleSkinFacade": false,
+    "floorArea": 25.0,
+    "name": "Wohnzimmer (mit Außenrollladen)",
+    "nightVentilation": "increased",
+    "nightVentilationBySystem": false,
+    "passiveCooling": false,
+    "region": "B",
+    "specialGeometry": false,
+    "sunspace": null,
+    "transparentInsulation": false,
+    "usage": "residential",
+    "windows": [
+      {
+        "area": 3.5,
+        "azimuth": 180.0,
+        "g": 0.6,
+        "name": "Süd",
+        "panes": "double",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "device": {
+            "kind": "shutterOrAwning",
+            "position": "external",
+            "reflectance": "white",
+            "transmission": "medium"
+          },
+          "kind": "reference"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      },
+      {
+        "area": 2.0,
+        "azimuth": 270.0,
+        "g": 0.6,
+        "name": "West",
+        "panes": "double",
+        "permanentGTot": null,
+        "permanentlySelfShaded": false,
+        "shading": {
+          "device": {
+            "kind": "shutterOrAwning",
+            "position": "external",
+            "reflectance": "white",
+            "transmission": "medium"
+          },
+          "kind": "reference"
+        },
+        "surroundings": null,
+        "surroundingsIncludeSelfShading": false,
+        "tilt": 90.0
+      }
+    ]
+  },
+  "margin": 0.1037,
+  "passes": true,
+  "sParts": {
+    "s1": 0.113,
+    "s2": 0.00918,
+    "s3": 0.0,
+    "s4": -0.0,
+    "s5": 0.0,
+    "s6": 0.0
+  },
+  "sVorh": 0.01848,
+  "sZul": 0.12218,
+  "simulationLimitKhA": 1200.0,
+  "simulationNeed": "NotNeeded",
+  "simulationRefTempC": 26.0,
+  "skipRouteA": false,
+  "skipRouteB": true,
+  "title": "Wohnzimmer Süd/West (Region B, schwer) — weißer Außenrollladen (Verzichtsroute b)",
+  "verdict": "NotRequired",
+  "windowRatio": 0.22
+}
