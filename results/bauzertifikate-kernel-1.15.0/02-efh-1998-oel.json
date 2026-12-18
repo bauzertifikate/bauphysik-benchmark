@@ -1,0 +1,84 @@
+{
+  "id": "02-efh-1998-oel",
+  "title": "EFH Bestand 1998 — Öl-Niedertemperaturkessel + Abluft",
+  "results": {
+    "gmodg-2027": {
+      "law": "gmodg-2027",
+      "norm": "DIN/TS 18599:2025-10",
+      "method": "din18599.run",
+      "kernelVersion": "1.15.0",
+      "tags": [
+        "law:gmodg-2027",
+        "norm:din-ts-18599:2025-10",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:all",
+        "status:pilot"
+      ],
+      "inputHash": "sha256:f5f69175aa0bed687e11fc0cc80d474fb8cf1785a8c5c467783dce165ca6fcb8",
+      "referenceAreaKind": "A_NGF",
+      "referenceAreaM2": 140.0,
+      "specificTransmissionWPerM2K": 0.5802,
+      "annualHeatingUsefulKWh": 13997.34,
+      "annualHotWaterUsefulKWh": 1330.0,
+      "finalEnergyKWhPerM2": 192.43,
+      "primaryEnergyKWhPerM2": 214.27,
+      "co2KgPerM2": 58.29,
+      "efficiencyClass": "F",
+      "carriers": [
+        {
+          "carrier": "heizoel",
+          "finalEnergyKWh": 26032.26,
+          "primaryFactor": 1.1,
+          "co2FactorGPerKWh": 310.0
+        },
+        {
+          "carrier": "strom_direkt",
+          "finalEnergyKWh": 908.5,
+          "primaryFactor": 1.5,
+          "co2FactorGPerKWh": 100.0
+        }
+      ]
+    },
+    "geg-2024": {
+      "law": "geg-2024",
+      "norm": "DIN V 18599:2018-09",
+      "method": "din18599.run",
+      "kernelVersion": "1.15.0",
+      "tags": [
+        "law:geg-2024",
+        "norm:din-v-18599:2018-09",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:residential",
+        "status:pilot"
+      ],
+      "inputHash": "sha256:f5f69175aa0bed687e11fc0cc80d474fb8cf1785a8c5c467783dce165ca6fcb8",
+      "referenceAreaKind": "A_N",
+      "referenceAreaM2": 166.4,
+      "specificTransmissionWPerM2K": 0.5802,
+      "annualHeatingUsefulKWh": 15863.92,
+      "annualHotWaterUsefulKWh": 1330.0,
+      "finalEnergyKWhPerM2": 156.47,
+      "primaryEnergyKWhPerM2": 176.01,
+      "co2KgPerM2": 49.9,
+      "efficiencyClass": "E",
+      "carriers": [
+        {
+          "carrier": "heizoel",
+          "finalEnergyKWh": 25110.16,
+          "primaryFactor": 1.1,
+          "co2FactorGPerKWh": 310.0
+        },
+        {
+          "carrier": "strom_direkt",
+          "finalEnergyKWh": 926.48,
+          "primaryFactor": 1.8,
+          "co2FactorGPerKWh": 560.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "input": {
+    "b": {
+      "category": "nichtwohngebaeude",
+      "year": 2005,
+      "heatedVolume": {
+        "value": 1440,
+        "source": "dokument",
+        "note": "Benchmark-Eingabe"
+      },
+      "zones": [
+        {
+          "id": "buero",
+          "usage": "einzelbuero",
+          "area": {
+            "value": 400,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "volume": {
+            "value": 1200,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        }
+      ],
+      "components": [
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 88,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 90,
+          "u": {
+            "value": 0.35,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 58,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 90,
+          "tilt": 90,
+          "u": {
+            "value": 0.35,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 76,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 180,
+          "tilt": 90,
+          "u": {
+            "value": 0.35,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 58,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 270,
+          "tilt": 90,
+          "u": {
+            "value": 0.35,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 30,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 90,
+          "u": {
+            "value": 1.3,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "MSIV 2",
+          "g": {
+            "value": 0.6,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 14,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 90,
+          "tilt": 90,
+          "u": {
+            "value": 1.3,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "MSIV 2",
+          "g": {
+            "value": 0.6,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 44,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 180,
+          "tilt": 90,
+          "u": {
+            "value": 1.3,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "MSIV 2",
+          "g": {
+            "value": 0.6,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 14,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 270,
+          "tilt": 90,
+          "u": {
+            "value": 1.3,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "MSIV 2",
+          "g": {
+            "value": 0.6,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "tuer",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 90,
+          "u": {
+            "value": 1.8,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "dach",
+          "boundary": "aussenluft",
+          "zone": "buero",
+          "area": {
+            "value": 240,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 0,
+          "u": {
+            "value": 0.22,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "boden",
+          "boundary": "erdreich",
+          "zone": "buero",
+          "area": {
+            "value": 240,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 0,
+          "u": {
+            "value": 0.32,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        }
+      ],
+      "systems": {
+        "generator": "brennwertkessel",
+        "carrier": "erdgas",
+        "year": 2015,
+        "settings": [
+          {
+            "key": "erzeuger",
+            "value": "brennwertkessel",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "absenkung",
+            "value": "Nachtabschaltung",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "systemtemperaturen",
+            "value": "55/45 °C",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "verteilnetz",
+            "value": "Zweirohrnetz, Etagenringtyp",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "leitungsdaemmung",
+            "value": "gedämmt (ab 1995)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ueberstroemung",
+            "value": "nicht vorhanden",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "hydraulischer_abgleich",
+            "value": "statisch je Heizkörper",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpe_dimensionierung",
+            "value": "bedarfsausgelegt",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpe_regelung",
+            "value": "variabel druckgeregelt",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpenmanagement",
+            "value": "nein",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpe_intermittierend",
+            "value": "ja",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pufferspeicher",
+            "value": "nein",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "uebergabe",
+            "value": "Heizkörper",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "raumregelung",
+            "value": "P-Regler (zertifiziert)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_erzeugung",
+            "value": "dezentral elektrisch",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_leitungsdaemmung",
+            "value": "gedämmt (ab 1995)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_zapftemperaturregelung",
+            "value": "nein",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "lueftung",
+            "value": "freie Lüftung (Fensterlüftung)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "dichtheit",
+            "value": "ohne Dichtheitsprüfung",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        ]
+      }
+    },
+    "in": {
+      "geometry": {
+        "storeys": 2,
+        "storeyHeight": {
+          "value": 3.0,
+          "source": "dokument",
+          "note": "Benchmark-Eingabe"
+        },
+        "length": {
+          "value": 20.0,
+          "source": "dokument",
+          "note": "Benchmark-Eingabe"
+        },
+        "width": {
+          "value": 12.0,
+          "source": "dokument",
+          "note": "Benchmark-Eingabe"
+        }
+      },
+      "heating": {
+        "boiler": {
+          "output": {
+            "value": 35,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "location": "unbeheizt"
+        },
+        "radiators": "aussenwand"
+      },
+      "hotWater": {
+        "electric": {
+          "heater": "durchlauf_elektronisch"
+        }
+      },
+      "zones": [
+        {
+          "zone": "buero",
+          "occupancy": "mittel",
+          "hotWater": "ja",
+          "lighting": {
+            "lamp": "led",
+            "luminaire": "direkt",
+            "lintel": {
+              "value": 2.2,
+              "source": "dokument",
+              "note": "Benchmark-Eingabe"
+            },
+            "separate": "ja"
+          }
+        }
+      ]
+    }
+  }
+}

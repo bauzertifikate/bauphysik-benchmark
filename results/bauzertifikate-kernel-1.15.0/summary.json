@@ -1,0 +1,476 @@
+{
+  "benchmarkEdition": "0.1.0",
+  "generatedOn": "2026-12-18",
+  "engine": {
+    "name": "Bauzertifikate DIN/TS 18599 Kernel",
+    "version": "1.15.0",
+    "climate": "potsdam",
+    "tagsByLaw": {
+      "gmodg-2027": [
+        "law:gmodg-2027",
+        "norm:din-ts-18599:2025-10",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:all",
+        "status:pilot"
+      ],
+      "geg-2024": [
+        "law:geg-2024",
+        "norm:din-v-18599:2018-09",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:residential",
+        "status:pilot"
+      ]
+    }
+  },
+  "buildings": [
+    {
+      "id": "01-efh-1965-gas",
+      "short": "EFH Bestand 1965 (Gas-Brennwert)",
+      "title": "EFH Bestand 1965 — Gas-Brennwertkessel",
+      "category": "Wohngebäude (1 Zone, 1 WE)",
+      "method": "din18599.run",
+      "inputHash": "sha256:343a487bddfaae3f21fa561220c057e808b8a6d725457ff7da77fac2e77c33da",
+      "results": {
+        "gmodg-2027": {
+          "law": "gmodg-2027",
+          "norm": "DIN/TS 18599:2025-10",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:gmodg-2027",
+            "norm:din-ts-18599:2025-10",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:all",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:343a487bddfaae3f21fa561220c057e808b8a6d725457ff7da77fac2e77c33da",
+          "referenceAreaKind": "A_NGF",
+          "referenceAreaM2": 150.0,
+          "specificTransmissionWPerM2K": 1.2475,
+          "annualHeatingUsefulKWh": 39125.26,
+          "annualHotWaterUsefulKWh": 1350.0,
+          "finalEnergyKWhPerM2": 430.8,
+          "primaryEnergyKWhPerM2": 476.97,
+          "co2KgPerM2": 102.31,
+          "efficiencyClass": "H",
+          "carriers": [
+            {
+              "carrier": "erdgas",
+              "finalEnergyKWh": 63460.65,
+              "primaryFactor": 1.1,
+              "co2FactorGPerKWh": 240.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 1159.07,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            }
+          ]
+        },
+        "geg-2024": {
+          "law": "geg-2024",
+          "norm": "DIN V 18599:2018-09",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:geg-2024",
+            "norm:din-v-18599:2018-09",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:residential",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:343a487bddfaae3f21fa561220c057e808b8a6d725457ff7da77fac2e77c33da",
+          "referenceAreaKind": "A_N",
+          "referenceAreaM2": 192.0,
+          "specificTransmissionWPerM2K": 1.2475,
+          "annualHeatingUsefulKWh": 43806.62,
+          "annualHotWaterUsefulKWh": 1350.0,
+          "finalEnergyKWhPerM2": 317.8,
+          "primaryEnergyKWhPerM2": 354.47,
+          "co2KgPerM2": 78.51,
+          "efficiencyClass": "H",
+          "carriers": [
+            {
+              "carrier": "erdgas",
+              "finalEnergyKWh": 59674.39,
+              "primaryFactor": 1.1,
+              "co2FactorGPerKWh": 240.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 1342.72,
+              "primaryFactor": 1.8,
+              "co2FactorGPerKWh": 560.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "02-efh-1998-oel",
+      "short": "EFH Bestand 1998 (Öl-NT + Abluft)",
+      "title": "EFH Bestand 1998 — Öl-Niedertemperaturkessel + Abluft",
+      "category": "Wohngebäude (1 Zone, 1 WE)",
+      "method": "din18599.run",
+      "inputHash": "sha256:f5f69175aa0bed687e11fc0cc80d474fb8cf1785a8c5c467783dce165ca6fcb8",
+      "results": {
+        "gmodg-2027": {
+          "law": "gmodg-2027",
+          "norm": "DIN/TS 18599:2025-10",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:gmodg-2027",
+            "norm:din-ts-18599:2025-10",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:all",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:f5f69175aa0bed687e11fc0cc80d474fb8cf1785a8c5c467783dce165ca6fcb8",
+          "referenceAreaKind": "A_NGF",
+          "referenceAreaM2": 140.0,
+          "specificTransmissionWPerM2K": 0.5802,
+          "annualHeatingUsefulKWh": 13997.34,
+          "annualHotWaterUsefulKWh": 1330.0,
+          "finalEnergyKWhPerM2": 192.43,
+          "primaryEnergyKWhPerM2": 214.27,
+          "co2KgPerM2": 58.29,
+          "efficiencyClass": "F",
+          "carriers": [
+            {
+              "carrier": "heizoel",
+              "finalEnergyKWh": 26032.26,
+              "primaryFactor": 1.1,
+              "co2FactorGPerKWh": 310.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 908.5,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            }
+          ]
+        },
+        "geg-2024": {
+          "law": "geg-2024",
+          "norm": "DIN V 18599:2018-09",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:geg-2024",
+            "norm:din-v-18599:2018-09",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:residential",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:f5f69175aa0bed687e11fc0cc80d474fb8cf1785a8c5c467783dce165ca6fcb8",
+          "referenceAreaKind": "A_N",
+          "referenceAreaM2": 166.4,
+          "specificTransmissionWPerM2K": 0.5802,
+          "annualHeatingUsefulKWh": 15863.92,
+          "annualHotWaterUsefulKWh": 1330.0,
+          "finalEnergyKWhPerM2": 156.47,
+          "primaryEnergyKWhPerM2": 176.01,
+          "co2KgPerM2": 49.9,
+          "efficiencyClass": "E",
+          "carriers": [
+            {
+              "carrier": "heizoel",
+              "finalEnergyKWh": 25110.16,
+              "primaryFactor": 1.1,
+              "co2FactorGPerKWh": 310.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 926.48,
+              "primaryFactor": 1.8,
+              "co2FactorGPerKWh": 560.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "03-efh-2026-wp-pv",
+      "short": "EFH Neubau 2026 (L/W-WP + WRG + PV)",
+      "title": "EFH Neubau 2026 — Luft/Wasser-Wärmepumpe + WRG + PV",
+      "category": "Wohngebäude (1 Zone, 1 WE)",
+      "method": "din18599.run",
+      "inputHash": "sha256:3cb4c687a4e0ea1a67ab5903938f732032aa58f96cad4cce086ceedb2c0f8f1b",
+      "results": {
+        "gmodg-2027": {
+          "law": "gmodg-2027",
+          "norm": "DIN/TS 18599:2025-10",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:gmodg-2027",
+            "norm:din-ts-18599:2025-10",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:all",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:3cb4c687a4e0ea1a67ab5903938f732032aa58f96cad4cce086ceedb2c0f8f1b",
+          "referenceAreaKind": "A_NGF",
+          "referenceAreaM2": 160.0,
+          "specificTransmissionWPerM2K": 0.2734,
+          "annualHeatingUsefulKWh": 4795.52,
+          "annualHotWaterUsefulKWh": 1360.0,
+          "finalEnergyKWhPerM2": 6.93,
+          "primaryEnergyKWhPerM2": 10.39,
+          "co2KgPerM2": 0.69,
+          "efficiencyClass": "A+",
+          "carriers": [
+            {
+              "carrier": "strom_waermepumpe",
+              "finalEnergyKWh": 1108.53,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            }
+          ]
+        },
+        "geg-2024": {
+          "law": "geg-2024",
+          "norm": "DIN V 18599:2018-09",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:geg-2024",
+            "norm:din-v-18599:2018-09",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:residential",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:3cb4c687a4e0ea1a67ab5903938f732032aa58f96cad4cce086ceedb2c0f8f1b",
+          "referenceAreaKind": "A_N",
+          "referenceAreaM2": 179.2,
+          "specificTransmissionWPerM2K": 0.2734,
+          "annualHeatingUsefulKWh": 5555.25,
+          "annualHotWaterUsefulKWh": 1360.0,
+          "finalEnergyKWhPerM2": 8.28,
+          "primaryEnergyKWhPerM2": 14.91,
+          "co2KgPerM2": 4.64,
+          "efficiencyClass": "A+",
+          "carriers": [
+            {
+              "carrier": "strom_waermepumpe",
+              "finalEnergyKWh": 1484.01,
+              "primaryFactor": 1.8,
+              "co2FactorGPerKWh": 560.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "04-mfh-1978-fw-solar",
+      "short": "MFH Bestand 1978, 6 WE (Fernwärme + Solar)",
+      "title": "MFH Bestand 1978 (6 WE) — Fernwärme + Solarthermie",
+      "category": "Wohngebäude (1 Zone, 6 WE)",
+      "method": "din18599.run",
+      "inputHash": "sha256:b97ab0335794ccacb4fbf35493ef12c7efba4ce318ff25fef07c6c9685687963",
+      "results": {
+        "gmodg-2027": {
+          "law": "gmodg-2027",
+          "norm": "DIN/TS 18599:2025-10",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:gmodg-2027",
+            "norm:din-ts-18599:2025-10",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:all",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:b97ab0335794ccacb4fbf35493ef12c7efba4ce318ff25fef07c6c9685687963",
+          "referenceAreaKind": "A_NGF",
+          "referenceAreaM2": 480.0,
+          "specificTransmissionWPerM2K": 0.4545,
+          "annualHeatingUsefulKWh": 37491.36,
+          "annualHotWaterUsefulKWh": 6000.0,
+          "finalEnergyKWhPerM2": 118.52,
+          "primaryEnergyKWhPerM2": 54.59,
+          "co2KgPerM2": 21.24,
+          "efficiencyClass": "D",
+          "carriers": [
+            {
+              "carrier": "fernwaerme",
+              "finalEnergyKWh": 56311.21,
+              "primaryFactor": 0.45,
+              "co2FactorGPerKWh": 180.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 576.82,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            }
+          ],
+          "notes": [
+            "FW-FAKTOR-2027: ab 2027 muss der veröffentlichte Primärenergiefaktor der Fernwärme mit den Faktoren der Anlage 4 GModG 2027 ermittelt sein (§ 22 Abs. 5 GModG 2027); ein nach altem Recht veröffentlichter Wert ist nicht verwendbar – bitte beim Versorger prüfen."
+          ]
+        },
+        "geg-2024": {
+          "law": "geg-2024",
+          "norm": "DIN V 18599:2018-09",
+          "method": "din18599.run",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:geg-2024",
+            "norm:din-v-18599:2018-09",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:residential",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:b97ab0335794ccacb4fbf35493ef12c7efba4ce318ff25fef07c6c9685687963",
+          "referenceAreaKind": "A_N",
+          "referenceAreaM2": 552.96,
+          "specificTransmissionWPerM2K": 0.4545,
+          "annualHeatingUsefulKWh": 38014.31,
+          "annualHotWaterUsefulKWh": 6000.0,
+          "finalEnergyKWhPerM2": 101.73,
+          "primaryEnergyKWhPerM2": 47.11,
+          "co2KgPerM2": 18.69,
+          "efficiencyClass": "D",
+          "carriers": [
+            {
+              "carrier": "fernwaerme",
+              "finalEnergyKWh": 55705.36,
+              "primaryFactor": 0.45,
+              "co2FactorGPerKWh": 180.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 545.7,
+              "primaryFactor": 1.8,
+              "co2FactorGPerKWh": 560.0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "05-nwg-buero-gas",
+      "short": "NWG Büro Bestand 2005 (1 Zone, Gas-BW)",
+      "title": "NWG Bürogebäude Bestand 2005 — 1 Zone Einzelbüro, Gas-Brennwertkessel",
+      "category": "Nichtwohngebäude (1 Zone Einzelbüro)",
+      "method": "din18599.rate_non_residential",
+      "inputHash": "sha256:0ba8c5a58865f7ad5badc29683403c30f1012248a9b7116b8ced77769f675308",
+      "results": {
+        "gmodg-2027": {
+          "law": "gmodg-2027",
+          "norm": "DIN/TS 18599:2025-10",
+          "method": "din18599.rate_non_residential",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:gmodg-2027",
+            "norm:din-ts-18599:2025-10",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:all",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:0ba8c5a58865f7ad5badc29683403c30f1012248a9b7116b8ced77769f675308",
+          "referenceAreaKind": "A_NGF",
+          "referenceAreaM2": 400,
+          "finalEnergyKWhPerM2": 156.05,
+          "primaryEnergyKWhPerM2": 178.28,
+          "referencePrimaryEnergyKWhPerM2": 100.4,
+          "ratio": 1.7757,
+          "co2KgPerM2": 35.14,
+          "efficiencyClass": "C",
+          "carriers": [
+            {
+              "carrier": "erdgas",
+              "finalEnergyKWh": 55800.21,
+              "primaryFactor": 1.1,
+              "co2FactorGPerKWh": 240.0
+            },
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 6620.39,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            }
+          ],
+          "notes": [
+            "Nichtwohngebäude-Bewertung gegen Anlage-2-Referenzgebäude ist als Pilotstand (status:pilot) gekennzeichnet."
+          ]
+        }
+      }
+    },
+    {
+      "id": "06-nwg-buero-rlt-2z",
+      "short": "NWG Verwaltung 2026 (2 Zonen, WP + RLT)",
+      "title": "NWG Verwaltungsgebäude 2026 — 2 Zonen (Büro + Besprechung), WP + RLT mit WRG",
+      "category": "Nichtwohngebäude (2 Zonen: Büro + Besprechung)",
+      "method": "din18599.rate_non_residential",
+      "inputHash": "sha256:5a998ff6eeff058a9c4d710c795263f75110f0c963bd06773d83e0c72bad1521",
+      "results": {
+        "gmodg-2027": {
+          "law": "gmodg-2027",
+          "norm": "DIN/TS 18599:2025-10",
+          "method": "din18599.rate_non_residential",
+          "kernelVersion": "1.15.0",
+          "tags": [
+            "law:gmodg-2027",
+            "norm:din-ts-18599:2025-10",
+            "norm:din-en-iso-6946:2018-03",
+            "norm:din-en-iso-10077-1:2020-10",
+            "climate:potsdam",
+            "scope:all",
+            "status:pilot"
+          ],
+          "inputHash": "sha256:5a998ff6eeff058a9c4d710c795263f75110f0c963bd06773d83e0c72bad1521",
+          "referenceAreaKind": "A_NGF",
+          "referenceAreaM2": 600,
+          "finalEnergyKWhPerM2": 37.38,
+          "primaryEnergyKWhPerM2": 56.07,
+          "referencePrimaryEnergyKWhPerM2": 90.45,
+          "ratio": 0.6199,
+          "co2KgPerM2": 3.74,
+          "efficiencyClass": "A",
+          "carriers": [
+            {
+              "carrier": "strom_direkt",
+              "finalEnergyKWh": 16278.43,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            },
+            {
+              "carrier": "strom_waermepumpe",
+              "finalEnergyKWh": 6149.31,
+              "primaryFactor": 1.5,
+              "co2FactorGPerKWh": 100.0
+            }
+          ],
+          "notes": [
+            "Nichtwohngebäude-Bewertung gegen Anlage-2-Referenzgebäude ist als Pilotstand (status:pilot) gekennzeichnet."
+          ]
+        }
+      }
+    }
+  ]
+}

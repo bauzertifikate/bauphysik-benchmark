@@ -1,0 +1,47 @@
+{
+  "id": "05-nwg-buero-gas",
+  "title": "NWG Bürogebäude Bestand 2005 — 1 Zone Einzelbüro, Gas-Brennwertkessel",
+  "results": {
+    "gmodg-2027": {
+      "law": "gmodg-2027",
+      "norm": "DIN/TS 18599:2025-10",
+      "method": "din18599.rate_non_residential",
+      "kernelVersion": "1.15.0",
+      "tags": [
+        "law:gmodg-2027",
+        "norm:din-ts-18599:2025-10",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:all",
+        "status:pilot"
+      ],
+      "inputHash": "sha256:0ba8c5a58865f7ad5badc29683403c30f1012248a9b7116b8ced77769f675308",
+      "referenceAreaKind": "A_NGF",
+      "referenceAreaM2": 400,
+      "finalEnergyKWhPerM2": 156.05,
+      "primaryEnergyKWhPerM2": 178.28,
+      "referencePrimaryEnergyKWhPerM2": 100.4,
+      "ratio": 1.7757,
+      "co2KgPerM2": 35.14,
+      "efficiencyClass": "C",
+      "carriers": [
+        {
+          "carrier": "erdgas",
+          "finalEnergyKWh": 55800.21,
+          "primaryFactor": 1.1,
+          "co2FactorGPerKWh": 240.0
+        },
+        {
+          "carrier": "strom_direkt",
+          "finalEnergyKWh": 6620.39,
+          "primaryFactor": 1.5,
+          "co2FactorGPerKWh": 100.0
+        }
+      ],
+      "notes": [
+        "Nichtwohngebäude-Bewertung gegen Anlage-2-Referenzgebäude ist als Pilotstand (status:pilot) gekennzeichnet."
+      ]
+    }
+  }
+}

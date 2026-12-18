@@ -1,0 +1,419 @@
+{
+  "input": {
+    "b": {
+      "category": "wohngebaeude",
+      "year": 1965,
+      "dwellings": 1,
+      "heatedVolume": {
+        "value": 600,
+        "source": "dokument",
+        "note": "Benchmark-Eingabe"
+      },
+      "zones": [
+        {
+          "id": "wohnen",
+          "usage": "wohnen",
+          "area": {
+            "value": 150,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "volume": {
+            "value": 456,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        }
+      ],
+      "components": [
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 55,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 90,
+          "u": {
+            "value": 1.4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 56,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 90,
+          "tilt": 90,
+          "u": {
+            "value": 1.4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 48,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 180,
+          "tilt": 90,
+          "u": {
+            "value": 1.4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "aussenwand",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 56,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 270,
+          "tilt": 90,
+          "u": {
+            "value": 1.4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 3,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 90,
+          "u": {
+            "value": 2.7,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "zweifach",
+          "g": {
+            "value": 0.75,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 90,
+          "tilt": 90,
+          "u": {
+            "value": 2.7,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "zweifach",
+          "g": {
+            "value": 0.75,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 12,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 180,
+          "tilt": 90,
+          "u": {
+            "value": 2.7,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "zweifach",
+          "g": {
+            "value": 0.75,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "fenster",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 4,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 270,
+          "tilt": 90,
+          "u": {
+            "value": 2.7,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "glazing": "zweifach",
+          "g": {
+            "value": 0.75,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "tuer",
+          "boundary": "aussenluft",
+          "area": {
+            "value": 2,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 90,
+          "u": {
+            "value": 2.9,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "oberste_decke",
+          "boundary": "unbeheizt",
+          "space": "dachraum_ungedaemmt",
+          "area": {
+            "value": 100,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 0,
+          "u": {
+            "value": 0.7,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        },
+        {
+          "kind": "kellerdecke",
+          "boundary": "unbeheizt",
+          "space": "keller",
+          "area": {
+            "value": 100,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "azimuth": 0,
+          "tilt": 0,
+          "u": {
+            "value": 1.0,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        }
+      ],
+      "systems": {
+        "generator": "brennwertkessel",
+        "carrier": "erdgas",
+        "year": 2012,
+        "settings": [
+          {
+            "key": "erzeuger",
+            "value": "brennwertkessel",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "absenkung",
+            "value": "Nachtabschaltung",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "systemtemperaturen",
+            "value": "70/55 °C",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "verteilnetz",
+            "value": "Zweirohrnetz, Etagenringtyp",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "leitungsdaemmung",
+            "value": "gedämmt (ab 1995)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ueberstroemung",
+            "value": "vorhanden",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "hydraulischer_abgleich",
+            "value": "nicht durchgeführt",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpe_dimensionierung",
+            "value": "nicht bedarfsausgelegt",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpe_regelung",
+            "value": "konstantdruckgeregelt",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpenmanagement",
+            "value": "nein",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pumpe_intermittierend",
+            "value": "ja",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "pufferspeicher",
+            "value": "nein",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "uebergabe",
+            "value": "Heizkörper, Fußbodenheizung anteilig",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "raumregelung",
+            "value": "P-Regler (zertifiziert)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_erzeugung",
+            "value": "über den Wärmeerzeuger der Heizung",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_verteilnetz",
+            "value": "Netztyp I (Steigestrang)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_zirkulation",
+            "value": "ja",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_leitungsdaemmung",
+            "value": "gedämmt (ab 1995)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_speicher",
+            "value": "indirekt beheizt (1987 bis 1994)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "ww_zapftemperaturregelung",
+            "value": "nein",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "lueftung",
+            "value": "freie Lüftung (Fensterlüftung)",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          {
+            "key": "dichtheit",
+            "value": "ohne Dichtheitsprüfung",
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          }
+        ]
+      }
+    },
+    "in": {
+      "geometry": {
+        "storeys": 2,
+        "storeyHeight": {
+          "value": 3.0,
+          "source": "dokument",
+          "note": "Benchmark-Eingabe"
+        },
+        "length": {
+          "value": 10.0,
+          "source": "dokument",
+          "note": "Benchmark-Eingabe"
+        },
+        "width": {
+          "value": 10.0,
+          "source": "dokument",
+          "note": "Benchmark-Eingabe"
+        }
+      },
+      "heating": {
+        "boiler": {
+          "output": {
+            "value": 20,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "location": "unbeheizt"
+        },
+        "radiators": "aussenwand",
+        "floorHeating": {
+          "share": {
+            "value": 0.2,
+            "source": "dokument",
+            "note": "Benchmark-Eingabe"
+          },
+          "construction": "nass",
+          "insulation": "ohne"
+        }
+      },
+      "hotWater": {
+        "storage": {
+          "location": "unbeheizt",
+          "placement": "kesselraum"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "06-nwg-buero-rlt-2z",
+  "title": "NWG Verwaltungsgebäude 2026 — 2 Zonen (Büro + Besprechung), WP + RLT mit WRG",
+  "results": {
+    "gmodg-2027": {
+      "law": "gmodg-2027",
+      "norm": "DIN/TS 18599:2025-10",
+      "method": "din18599.rate_non_residential",
+      "kernelVersion": "1.15.0",
+      "tags": [
+        "law:gmodg-2027",
+        "norm:din-ts-18599:2025-10",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:all",
+        "status:pilot"
+      ],
+      "inputHash": "sha256:5a998ff6eeff058a9c4d710c795263f75110f0c963bd06773d83e0c72bad1521",
+      "referenceAreaKind": "A_NGF",
+      "referenceAreaM2": 600,
+      "finalEnergyKWhPerM2": 37.38,
+      "primaryEnergyKWhPerM2": 56.07,
+      "referencePrimaryEnergyKWhPerM2": 90.45,
+      "ratio": 0.6199,
+      "co2KgPerM2": 3.74,
+      "efficiencyClass": "A",
+      "carriers": [
+        {
+          "carrier": "strom_direkt",
+          "finalEnergyKWh": 16278.43,
+          "primaryFactor": 1.5,
+          "co2FactorGPerKWh": 100.0
+        },
+        {
+          "carrier": "strom_waermepumpe",
+          "finalEnergyKWh": 6149.31,
+          "primaryFactor": 1.5,
+          "co2FactorGPerKWh": 100.0
+        }
+      ],
+      "notes": [
+        "Nichtwohngebäude-Bewertung gegen Anlage-2-Referenzgebäude ist als Pilotstand (status:pilot) gekennzeichnet."
+      ]
+    }
+  }
+}

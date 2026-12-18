@@ -1,0 +1,87 @@
+{
+  "id": "04-mfh-1978-fw-solar",
+  "title": "MFH Bestand 1978 (6 WE) — Fernwärme + Solarthermie",
+  "results": {
+    "gmodg-2027": {
+      "law": "gmodg-2027",
+      "norm": "DIN/TS 18599:2025-10",
+      "method": "din18599.run",
+      "kernelVersion": "1.15.0",
+      "tags": [
+        "law:gmodg-2027",
+        "norm:din-ts-18599:2025-10",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:all",
+        "status:pilot"
+      ],
+      "inputHash": "sha256:b97ab0335794ccacb4fbf35493ef12c7efba4ce318ff25fef07c6c9685687963",
+      "referenceAreaKind": "A_NGF",
+      "referenceAreaM2": 480.0,
+      "specificTransmissionWPerM2K": 0.4545,
+      "annualHeatingUsefulKWh": 37491.36,
+      "annualHotWaterUsefulKWh": 6000.0,
+      "finalEnergyKWhPerM2": 118.52,
+      "primaryEnergyKWhPerM2": 54.59,
+      "co2KgPerM2": 21.24,
+      "efficiencyClass": "D",
+      "carriers": [
+        {
+          "carrier": "fernwaerme",
+          "finalEnergyKWh": 56311.21,
+          "primaryFactor": 0.45,
+          "co2FactorGPerKWh": 180.0
+        },
+        {
+          "carrier": "strom_direkt",
+          "finalEnergyKWh": 576.82,
+          "primaryFactor": 1.5,
+          "co2FactorGPerKWh": 100.0
+        }
+      ],
+      "notes": [
+        "FW-FAKTOR-2027: ab 2027 muss der veröffentlichte Primärenergiefaktor der Fernwärme mit den Faktoren der Anlage 4 GModG 2027 ermittelt sein (§ 22 Abs. 5 GModG 2027); ein nach altem Recht veröffentlichter Wert ist nicht verwendbar – bitte beim Versorger prüfen."
+      ]
+    },
+    "geg-2024": {
+      "law": "geg-2024",
+      "norm": "DIN V 18599:2018-09",
+      "method": "din18599.run",
+      "kernelVersion": "1.15.0",
+      "tags": [
+        "law:geg-2024",
+        "norm:din-v-18599:2018-09",
+        "norm:din-en-iso-6946:2018-03",
+        "norm:din-en-iso-10077-1:2020-10",
+        "climate:potsdam",
+        "scope:residential",
+        "status:pilot"
+      ],
+      "inputHash": "sha256:b97ab0335794ccacb4fbf35493ef12c7efba4ce318ff25fef07c6c9685687963",
+      "referenceAreaKind": "A_N",
+      "referenceAreaM2": 552.96,
+      "specificTransmissionWPerM2K": 0.4545,
+      "annualHeatingUsefulKWh": 38014.31,
+      "annualHotWaterUsefulKWh": 6000.0,
+      "finalEnergyKWhPerM2": 101.73,
+      "primaryEnergyKWhPerM2": 47.11,
+      "co2KgPerM2": 18.69,
+      "efficiencyClass": "D",
+      "carriers": [
+        {
+          "carrier": "fernwaerme",
+          "finalEnergyKWh": 55705.36,
+          "primaryFactor": 0.45,
+          "co2FactorGPerKWh": 180.0
+        },
+        {
+          "carrier": "strom_direkt",
+          "finalEnergyKWh": 545.7,
+          "primaryFactor": 1.8,
+          "co2FactorGPerKWh": 560.0
+        }
+      ]
+    }
+  }
+}
