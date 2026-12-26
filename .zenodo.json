@@ -1,0 +1,14 @@
+{
+  "title": "Offene Bauphysik-Benchmarks: reference cases and results for DIN/TS 18599, DIN EN 12831-1, DIN EN ISO 10211 and DIN 4108-2",
+  "upload_type": "dataset",
+  "description": "<p>Open building-physics benchmarks for German and European standards: fully specified reference cases with input files and result tables for the energy balance (DIN V 18599:2018-09 and DIN/TS 18599:2025-10), the room-by-room heat load (DIN EN 12831-1, DIN/TS 12831-1), thermal bridges and U-values (DIN EN ISO 10211 Annex C, DIN EN ISO 6946, DIN EN ISO 10077-1) and summer thermal protection (DIN 4108-2:2026-05), with a register of norm interpretations. Documentation in German with an English summary.</p><p>The results come from the Bauzertifikate calculation kernel 1.15.0 and carry the status <code>pilot</code>. The kernel itself is proprietary and not part of this archive.</p><p>Licences by part: input files and result tables CC0 1.0; documentation and the register of interpretations CC BY 4.0; scripts Apache-2.0 or MIT. See the file LICENSE.</p>",
+  "creators": [{ "name": "Bauzertifikate" }],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "deu",
+  "keywords": ["building physics", "benchmark", "energy simulation", "DIN V 18599", "DIN/TS 18599", "DIN EN 12831-1", "ISO 10211", "DIN 4108-2", "GEG", "GModG", "heat load", "thermal bridges"],
+  "related_identifiers": [
+    { "identifier": "https://bauzertifikate.de/benchmark", "relation": "isDocumentedBy" },
+    { "identifier": "https://github.com/bauzertifikate/bzf", "relation": "references" }
+  ]
+}
