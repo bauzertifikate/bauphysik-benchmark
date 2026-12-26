@@ -9,6 +9,7 @@
 > Includes a clause-level norm interpretation & errata registry ([`AUSLEGUNGEN.md`](AUSLEGUNGEN.md)). Universities, research institutes, and software vendors are invited to submit comparative results via Pull Request or GitHub Issue.
 
 **Ausgabe:** `0.2.1` (Stand: 26. Dezember 2026; Fälle und Ergebnisse unverändert seit `0.2.0`)  
+**Zitieren:** DOI [10.5281/zenodo.25658851](https://doi.org/10.5281/zenodo.25658851) für alle Ausgaben, dazu die verwendete Ausgabe nennen ([`CITATION.cff`](CITATION.cff))  
 **Web-Übersicht:** [bauzertifikate.de/benchmark](https://bauzertifikate.de/benchmark) · **Rechenkern-API:** [bauzertifikate.de/rechenkern](https://bauzertifikate.de/rechenkern) · **Offenes Gebäudedatenformat:** [bauzertifikate/bzf](https://github.com/bauzertifikate/bzf)
 
 ---

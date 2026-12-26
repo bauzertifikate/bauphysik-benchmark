@@ -5,6 +5,7 @@ type: dataset
 authors:
   - name: "Bauzertifikate"
     website: "https://bauzertifikate.de"
+doi: 10.5281/zenodo.25658851
 url: "https://bauzertifikate.de/benchmark"
 repository: "https://github.com/bauzertifikate/bauphysik-benchmark"
 license:
