@@ -5,8 +5,8 @@ Copyright (c) 2026 Bauzertifikate contributors
 Each part is offered under the following terms:
 
 - Documentation (*.md, including AUSLEGUNGEN.md): Creative Commons Attribution 4.0 International (CC-BY-4.0).
-- Building input files (buildings/*/input.json) and benchmark result tables (results/**/*.json, results/**/*.csv):
-  Creative Commons Zero v1.0 Universal (CC0-1.0).
+- Input files and benchmark result tables, that is every *.json and *.csv under buildings/, results/, din12831/,
+  iso10211-uvalues/ and din4108-2/: Creative Commons Zero v1.0 Universal (CC0-1.0).
 - Helper scripts (scripts/): Apache License 2.0 OR MIT, at the recipient's option.
 
 Full licence texts are included in LICENSES/.
